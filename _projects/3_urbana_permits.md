@@ -2,7 +2,6 @@
 name: Which Permits Were Issued Most Frequently in Urbana in 2025?
 tools: [Python, Altair, Vega-Lite]
 description: A look at Urbana permit records by type, month, and year.
-permalink: /projects/urbana-permits/
 custom_js:
   - vega.min
   - vega-lite.min
